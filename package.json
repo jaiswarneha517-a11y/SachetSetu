@@ -1,0 +1,16 @@
+{
+  "name": "sachetsetu-safe-sos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SachetSetu — Safe SOS hyperlocal emergency and everyday safety prototype (local-first, offline-capable, HITL-enforced)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/hitl.test.js",
+    "verify": "node scripts/verify.js",
+    "reset-db": "node server/index.js --reset-db"
+  }
+}
